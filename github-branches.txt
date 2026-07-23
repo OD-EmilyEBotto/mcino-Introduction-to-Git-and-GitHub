@@ -1,0 +1,4 @@
+theia@theia-emilybotto:/home/project/mcino-Introduction-to-Git-and-GitHub$ git branch -vv
+* bug-fix-revert 5cc35d4 [origin/bug-fix-revert] Revert "update year of README file"
+  bug-fix-typo   04cdf06 [origin/bug-fix-typo] update year of README file
+  main           04cdf06 [origin/main: ahead 1, behind 2] update year of README file
